@@ -1,0 +1,15 @@
+/Users/phanordroberto/Projects/EmployeeManagement/Application/bin/Debug/net8.0/Application.deps.json
+/Users/phanordroberto/Projects/EmployeeManagement/Application/bin/Debug/net8.0/Application.dll
+/Users/phanordroberto/Projects/EmployeeManagement/Application/bin/Debug/net8.0/Application.pdb
+/Users/phanordroberto/Projects/EmployeeManagement/Application/bin/Debug/net8.0/Domain.dll
+/Users/phanordroberto/Projects/EmployeeManagement/Application/bin/Debug/net8.0/Domain.pdb
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Application.csproj.AssemblyReference.cache
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Application.AssemblyInfoInputs.cache
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Application.AssemblyInfo.cs
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Application.csproj.CoreCompileInputs.cache
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Applicat.44B5EDA2.Up2Date
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Application.dll
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/refint/Application.dll
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/Application.pdb
+/Users/phanordroberto/Projects/EmployeeManagement/Application/obj/Debug/net8.0/ref/Application.dll

@@ -1,0 +1,54 @@
+@model Domain.DTOs.DepartmentDto;
+
+@{
+    ViewData["Name"] = "Editar Departmento";
+}
+
+<div class="mt-12 space-y-">
+    <div class="p-6 space-y-4 bg-white shadow rounded-2xl md:p-10">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+            <div class="">
+                <h2 class="text-2xl font-bold text-gray-800">Modificar Departamento</h2>
+                <p class="mt-2 text-gray-500">
+                    Modifica los campos para poder editar este departamento - @Model.Name
+                </p>
+            </div>
+
+            <a href="/position" class="border rounded px-3 py-1.5 hover:bg-gray-100">
+                Volver
+            </a>
+        </div>
+
+        <div class="text-sm text-red-600" role="alert">
+            @if (!string.IsNullOrEmpty(ViewData["Error"] as string))
+            {
+                @ViewData["Error"]
+            }
+        </div>
+
+        <form asp-action="Edit" asp-controller="Department" asp-route-id="@Model.Id" method="POST">
+            <div class="grid gap-6">
+                <input type="number" value="@Model.Id" class="hidden" asp-for="@Model.Id" id="Id" />
+
+                <div class="space-y-1">
+                    <label asp-for="@Model.Name" for="Name" class="block mb-1 text-sm font-medium text-gray-700">
+                        Name
+                    </label>
+
+                    <input asp-for="@Model.Name" type="text" id="Name"
+                        class="w-full px-4 py-3 transition duration-150 ease-in-out border border-gray-300 rounded-lg"
+                        placeholder="Ej: Manager">
+
+                    <span asp-validation-for="@Model.Name" class="mt-1 text-xs text-red-600"></span>
+                </div>
+
+                <div class="">
+                    <button type="submit"
+                        class="w-full px-4 py-3 text-sm font-medium text-white transition duration-150 ease-in-out bg-green-600 rounded-lg shadow-md hover:bg-green-700 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2">
+                        Editar Departmento
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

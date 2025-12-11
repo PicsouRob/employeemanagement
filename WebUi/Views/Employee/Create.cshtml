@@ -1,0 +1,105 @@
+@model Domain.DTOs.CreateEmployeeDto;
+
+@{
+    ViewData["Name"] = "Añadir Empleado";
+}
+
+<div class="mt-12 space-y-">
+    <div class="p-6 space-y-4 bg-white shadow rounded-2xl md:p-10">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+            <div class="">
+                <h2 class="text-2xl font-bold text-gray-800">Agregar Empleado</h2>
+                <p class="mt-2 text-gray-500">
+                    Llena los campos para poder agregar un empleado.
+                </p>
+            </div>
+        
+            <a href="/employee" class="border rounded px-3 py-1.5 hover:bg-gray-100">
+                Volver
+            </a>
+        </div>
+
+        <div class="text-sm text-red-600" role="alert">
+            @if (!string.IsNullOrEmpty(ViewData["Error"] as string))
+            {
+                @ViewData["Error"]
+            }
+        </div>
+
+        <form action="/employee/create" method="post">
+            <div class="grid gap-6 md:grid-cols-2">
+                <input type="checkbox" checked class="hidden" asp-for="@Model.EmployeeDto.IsActive" id="IsActive" />
+
+                <div class="space-y-1 md:col-span-2">
+                    <label asp-for="@Model.EmployeeDto.Name" for="Name" class="block mb-1 text-sm font-medium text-gray-700">
+                        Nombre
+                    </label>
+
+                    <input asp-for="@Model.EmployeeDto.Name" type="text" id="Name"
+                        class="w-full px-4 py-3 transition duration-150 ease-in-out border border-gray-300 rounded-lg"
+                        placeholder="Ej: Manager">
+
+                    <span asp-validation-for="@Model.EmployeeDto.Name" class="mt-1 text-xs text-red-600"></span>
+                </div>
+
+                <div class="space-y-1">
+                    <label asp-for="@Model.EmployeeDto.DepartmentId" for="DepartmentId"
+                        class="block mb-1 text-sm font-medium text-gray-700">
+                        Departamento
+                    </label>
+
+                    <select asp-for="@Model.EmployeeDto.DepartmentId" asp-items="@(new SelectList(Model.Departments, "Id", "Name"))"
+                        class="w-full px-4 py-3 transition duration-150 ease-in-out bg-transparent border border-gray-300 rounded-lg">
+                        <option selected value="0">Seleccionar departamento</option>
+                    </select>
+
+                    <span asp-validation-for="@Model.EmployeeDto.DepartmentId" class="mt-1 text-xs text-red-600"></span>
+                </div>
+
+                <div class="space-y-1">
+                    <label asp-for="@Model.EmployeeDto.PositionId" for="PositionId" class="block mb-1 text-sm font-medium text-gray-700">
+                        Posición
+                    </label>
+
+                    <select asp-for="@Model.EmployeeDto.PositionId" asp-items="@(new SelectList(Model.Positions, "Id", "Title"))"
+                        class="w-full px-4 py-3 transition duration-150 ease-in-out bg-transparent border border-gray-300 rounded-lg">
+                        <option selected value="0">Seleccionar posición</option>
+                    </select>
+
+                    <span asp-validation-for="@Model.EmployeeDto.PositionId" class="mt-1 text-xs text-red-600"></span>
+                </div>
+
+                <div class="space-y-1">
+                    <label asp-for="@Model.EmployeeDto.StartDate" for="StartDate" class="block mb-1 text-sm font-medium text-gray-700">
+                        Feche de ingreso
+                    </label>
+
+                    <input asp-for="@Model.EmployeeDto.StartDate" type="date" id="StartDate"
+                        class="w-full px-4 py-3 transition duration-150 ease-in-out border border-gray-300 rounded-lg"
+                        placeholder="01/01/2000">
+
+                    <span asp-validation-for="@Model.EmployeeDto.StartDate" class="mt-1 text-xs text-red-600"></span>
+                </div>
+
+                <div class="space-y-1">
+                    <label asp-for="@Model.EmployeeDto.Salary" for="Salary" class="block mb-1 text-sm font-medium text-gray-700">
+                        Salario
+                    </label>
+
+                    <input asp-for="@Model.EmployeeDto.Salary" type="number" id="Salary"
+                        class="w-full px-4 py-3 transition duration-150 ease-in-out border border-gray-300 rounded-lg"
+                        placeholder="Ej: Manager">
+
+                    <span asp-validation-for="@Model.EmployeeDto.Salary" class="mt-1 text-xs text-red-600"></span>
+                </div>
+
+                <div class="md:col-span-2">
+                    <button type="submit"
+                        class="w-full px-4 py-3 text-sm font-medium text-white transition duration-150 ease-in-out bg-green-600 rounded-lg shadow-md hover:bg-green-700 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2">
+                        Añadir Empleado
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

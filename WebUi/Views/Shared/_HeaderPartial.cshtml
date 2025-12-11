@@ -1,0 +1,33 @@
+﻿
+
+<header class="absolute inset-x-0 top-0 z-10 w-full border-b" x-data="{expanded: false}">
+    <div class="flex items-center justify-between px-4 py-3 mx-auto max-w-7xl">
+        <partial name="_LogoPartial" />
+
+        <ul class="items-center hidden md:flex gap-x-6">
+            <li>
+                <a asp-controller="Home" asp-action="Index" class="font-sans antialiased text-s hover:text-orange-500">Inicio</a>
+            </li>
+
+            <li>
+                <a asp-controller="Employee" asp-action="Index" class="font-sans antialiased text-s hover:text-orange-500">Empleados</a>
+            </li>
+
+            <li>
+                <a asp-controller="Department" asp-action="Index" class="font-sans antialiased text-s hover:text-orange-500">Departementos</a>
+            </li>
+
+            <li>
+                <a asp-controller="Position" asp-action="Index" class="font-sans antialiased text-s hover:text-orange-500">
+                    Posiciones
+                </a>
+            </li>
+
+            <li>
+                <a asp-controller="Contact" asp-action="Index" class="font-sans antialiased text-s hover:text-orange-500">Contacto</a>
+            </li>
+        </ul>
+
+        <partial name="_AccountPartial" />
+    </div>
+</header>

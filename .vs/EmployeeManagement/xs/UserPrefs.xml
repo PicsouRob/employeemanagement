@@ -1,0 +1,47 @@
+﻿<Properties StartupConfiguration="{E94D9F39-B998-4FBB-9CCE-7863D2F89ECF}|https">
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workbench ActiveDocument="Persistence/DependencyInjection.cs">
+    <Files>
+      <File FileName="Application/DependencyInjection.cs" Line="15" Column="1" />
+      <File FileName="Persistence/DependencyInjection.cs" Line="35" Column="1" />
+      <File FileName="Api/Program.cs" Line="12" Column="1" />
+      <File FileName="Api/Controllers/AuthController.cs" Line="9" Column="1" />
+      <File FileName="Api/Controllers/DepartmentController.cs" Line="8" Column="1" />
+      <File FileName="Api/Filters/ValidateModelFilter.cs" Line="33" Column="1" />
+      <File FileName="Application/DTOs/LoginDto.cs" Line="20" Column="1" />
+      <File FileName="WebUi/Program.cs" Line="3" Column="1" />
+      <File FileName="WebUi/DependencyInjection.cs" Line="1" Column="1" />
+      <File FileName="Persistence/Class1.cs" Line="1" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="EmployeeManagement" expanded="True">
+            <Node name="Api" expanded="True">
+              <Node name="Controllers" expanded="True" />
+              <Node name="Filters" expanded="True" />
+            </Node>
+            <Node name="Application" expanded="True">
+              <Node name="DTOs" expanded="True" />
+              <Node name="Interfaces" expanded="True">
+                <Node name="Services" expanded="True" />
+              </Node>
+              <Node name="Services" expanded="True" />
+            </Node>
+            <Node name="Infrastructure" expanded="True" />
+            <Node name="Persistence" expanded="True">
+              <Node name="Dependencies" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.ItemProperties.WebUi PreferredExecutionTarget="/Applications/Firefox.app" />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.Api PreferredExecutionTarget="/Applications/Firefox.app" />
+</Properties>

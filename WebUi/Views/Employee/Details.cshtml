@@ -1,0 +1,29 @@
+@model Domain.Entities.Employee;
+
+@{
+    ViewData["Title"] = "Ver Empleado";
+}
+
+<div class="mt-12 space-y-">
+    <div class="p-6 space-y-6 border border-dashed rounded shadow">
+        <div class="flex items-center justify-between gap-x-4">
+            <h1 class="text-xl font-bold">Información del empleado</h1>
+        
+            <a href="/position" class="px-3 py-2 border rounded hover:bg-gray-100">Volver</a>
+        </div>
+
+        <div class="p-4 space-y-3 border border-green-100 rounded">
+            <p class="text-sm text-forground">Nombre: @Model.Name</p>
+            <p class="text-sm text-forground">Salario: @Model.Salary</p>
+            <p class="text-sm text-forground">Fecha de inicio: @Model.StartDate.ToString("dd/MM/yyyy")</p>
+            <p class="text-sm text-forground">Estado: 
+                @if(Model.IsActive)
+                {
+                    <span class="text-green-600">Activo</span>
+                } else {
+                    <span class="text-red-600">Inactivo</span>
+                }
+            </p>
+        </div> 
+    </div>
+</div>

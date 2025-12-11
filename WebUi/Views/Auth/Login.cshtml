@@ -1,0 +1,72 @@
+﻿@model Domain.DTOs.LoginDto
+
+<main className="flex min-h-svh items-center justify-center px-4">
+    <div class="flex items-center justify-center min-h-screen">
+        <div class="w-full max-w-md">
+            <div class="p-6 bg-white border rounded-lg shadow-md">
+                <div class="pb-4 space-y-2 border-b">
+                    <h2 class="text-lg font-bold">Iniciar Sesión</h2>
+
+                    <p class="text-xs text-gray-500 md:text-sm">
+                        Introduce tu correo electrónico a continuación para iniciar sesión en tu cuenta
+                    </p>
+                </div>
+
+                <div class="pt-3">
+                    <form action="/auth/login" method="post" class="space-y-4">
+                        <div class="space-y-3">
+                            <label asp-for="Email" for="email" class="block text-sm font-medium text-gray-700">Correo Electrónico</label>
+
+                            <input asp-for="Email" type="email" id="email" name="email" placeholder="ex: johndoe@gmail.com" class="mt-1 block border text-sm place-holder:text-sm rounded px-2 py-2.5 w-full border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500" />
+
+                            <span asp-validation-for="Email" class="mt-1 text-xs text-red-600"></span>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <label asp-for="Password" for="password" class="block text-sm font-medium text-gray-700">Contraseña</label>
+                                @*<a href="/forgot-password" class="inline-block ml-auto text-sm text-indigo-600 hover:underline">¿Olvidaste tu contraseña?</a>*@
+                            </div>
+
+                            <input asp-for="Password" type="password" id="password" name="password" placeholder="********" class="mt-1 border rounded place-holder:text-sm px-2 py-2.5 block text-sm w-full border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500" autocomplete="current-password" />
+
+                            <span asp-validation-for="Password" class="mt-1 text-sm text-red-600"></span> 
+                        </div>
+
+                        <div class="flex items-center gap-2">
+                            <input asp-for="RememberMe" type="checkbox" id="rememberMe" name="rememberMe" class="w-4 h-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500" />
+
+                            <label asp-for="RememberMe" for="rememberMe" class="text-xs text-gray-700">Recordarme</label>
+                        </div>
+
+                        <div class="text-sm text-red-600" role="alert">
+                            @if (!string.IsNullOrEmpty(ViewData["AuthError"] as string))
+                            {
+                                @ViewData["AuthError"]
+                            }
+                        </div>
+
+                        <button type="submit"
+                            class="w-full p-2 text-sm text-white bg-green-600 rounded hover:bg-green-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-orange-500">
+                            Iniciar Sesión
+                        </button>
+                    </form>
+                </div>
+
+                <div class="pt-4 text-center border-t">
+                    <p
+                        class="text-xs text-gray-500"
+                        >
+                        ¿No tienes una cuenta?
+                        <a asp-area="" asp-controller="Auth"
+                            asp-action="Register"
+                            class="text-indigo-600 hover:underline"
+                        >
+                        Crear una cuenta
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>

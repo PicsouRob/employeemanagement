@@ -1,0 +1,11 @@
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/bin/Debug/net8.0/Domain.deps.json
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/bin/Debug/net8.0/Domain.dll
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/bin/Debug/net8.0/Domain.pdb
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/Domain.csproj.CoreCompileInputs.cache
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/Domain.dll
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/refint/Domain.dll
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/Domain.pdb
+/Users/phanordroberto/Projects/EmployeeManagement/Domain/obj/Debug/net8.0/ref/Domain.dll
